@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# Error handling
+ErrorDocument 404 /New%20Folder/error.php
